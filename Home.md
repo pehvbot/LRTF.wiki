@@ -1,0 +1,11 @@
+Welcome to the LRTF wiki!
+
+FAQ
+* **What is Less Real Test Flight?**  LRTF is a Kerbal Space Program add-on mod for the TestFlight parts failure mod and is intended for stock and stockalike games.  TestFlight is a highly configurable but also somewhat complicated mod almost exclusively used for RealismOverhaul/RP-1 engine failures.  LRTF adds a number of features not included in stock TestFlight including failures for non-engine parts and the ability to repair parts, among other things.
+
+* **What does it do?** LRTF adds entirely new failures and modifies existing failures found in TestFlight.  Along with modified versions of the engine failures found in TF, it adds failures for fuel tanks, control surfaces, parachutes, decouplers, antenna, command modules, etc.  Parts can fail in various ways, some partial, some total, and some catastrophic.  In addition LRTF adds the ability to repair these parts.
+
+* **How does it do this?** While TestFlight is a fairly complex mod, it can be broken down into two actions.  First, while a vessel is active and in flight TestFlight adds 'data units' (du) to each part as they are used.  So when engines are being fired, when tanks are being drained, etc. The total du for any given part represents how much testing has been done.  The more mature a part is, the less likely it is to fail.  Second it checks continually to see if a part has failed based on the number of 'du' that part currently has.    It tracks this failure rate using a 'reliability curve'.
+
+* **What is a reliability curve?**  The development cycle of real space hardware almost always follows the same pattern.  Hardware is often quite unreliable at first, with frequent failures for new and untested parts.  As flight information is gathered and as lessons are learned from previous failures, parts become more reliable.  Eventually the part reaches a point where it's as reliable as it can be.  However reliability doesn't improve at a smooth and even rate.  Hardware often improves fairly quickly at first as the easy to fix issues are dealt with but can take longer to sort out those hard to find bugs.  The reliability curve simulates this process with a high failure rate at first, quickly dropping to a lower rate, then slowly tapering down to the most reliable state.
+![](https://i.imgur.com/Sm08ncZ.png)
